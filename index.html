@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>郭老师汉语课堂 | 专业HSK与应用汉语教学</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fafafa;
+        }
+        .container { max-width: 800px; margin: 0 auto; padding: 20px; }
+        header {
+            text-align: center;
+            padding: 60px 20px 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 0 0 30px 30px;
+            margin-bottom: 40px;
+        }
+        header h1 { font-size: 2.5em; margin-bottom: 10px; }
+        header p { font-size: 1.2em; opacity: 0.9; }
+        .section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 20px;
+            border-radius: 16px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .section h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+            border-left: 4px solid #667eea;
+            padding-left: 15px;
+        }
+        .price-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        .price-table th, .price-table td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+        .price-table th {
+            background: #f8f9fa;
+            font-weight: 600;
+            color: #667eea;
+        }
+        .price-table tr:hover { background: #f8f9fa; }
+        .highlight {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 16px;
+            text-align: center;
+        }
+        .highlight h2 { color: white; border-left: none; padding-left: 0; }
+        .wechat {
+            display: inline-block;
+            background: #07c160;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 1.1em;
+            margin-top: 15px;
+            font-weight: 600;
+        }
+        .wechat:hover { background: #06ad56; }
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+        .feature-list li {
+            padding: 12px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+        .feature-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #999;
+            font-size: 0.9em;
+        }
+        .lang-switch {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            font-size: 0.9em;
+        }
+        .lang-switch a {
+            color: #667eea;
+            text-decoration: none;
+            margin: 0 5px;
+        }
+        .lang-switch a:hover { text-decoration: underline; }
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.8em; }
+            .section { padding: 20px; }
+            .price-table th, .price-table td { padding: 10px; font-size: 0.9em; }
+        }
+    </style>
+</head>
+<body>
+    <div class="lang-switch">
+        <a href="#zh">中文</a> | <a href="#ru">RU</a>
+    </div>
+
+    <header>
+        <h1>郭老师汉语课堂</h1>
+        <p>专业HSK考试辅导 · 实用汉语教学 · 一对一在线课程</p>
+    </header>
+
+    <div class="container">
+        <div class="section">
+            <h2>关于郭老师</h2>
+            <p>专注对俄汉语教学多年，熟悉俄罗斯学生学习特点。擅长HSK考试辅导，帮助学生高效通过HSK 3-6级。课程注重实用性，让学生在真实场景中掌握汉语。</p>
+        </div>
+
+        <div class="section">
+            <h2>课程体系</h2>
+            <ul class="feature-list">
+                <li><strong>HSK备考课程</strong> - 针对HSK 3-6级，系统讲解考点、真题训练</li>
+                <li><strong>应用汉语课程</strong> - 商务汉语、日常对话、中国文化</li>
+                <li><strong>发音纠正专项</strong> - 针对俄语母语者的声调、发音难点</li>
+                <li><strong>汉字书写课程</strong> - 从笔画到部首，系统学习汉字</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>课程价格</h2>
+            <table class="price-table">
+                <tr>
+                    <th>课程类型</th>
+                    <th>价格</th>
+                    <th>说明</th>
+                </tr>
+                <tr>
+                    <td><strong>一对一私教课</strong></td>
+                    <td style="color: #667eea; font-size: 1.2em; font-weight: 600;">180元/小时</td>
+                    <td>每次最低报名4节课</td>
+                </tr>
+                <tr>
+                    <td><strong>小班课</strong></td>
+                    <td style="color: #667eea; font-size: 1.2em; font-weight: 600;">80元/人/课</td>
+                    <td>4-6人/班，互动学习</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>学习资料下载</h2>
+            <p>📚 HSK词汇表、语法总结、模拟试题等学习资料持续更新中...</p>
+            <p style="margin-top: 15px; color: #999; font-size: 0.9em;">（联系郭老师获取最新资料）</p>
+        </div>
+
+        <div class="highlight">
+            <h2>预约试听课</h2>
+            <p style="font-size: 1.1em; margin-bottom: 10px;">添加微信，开启你的汉语学习之旅</p>
+            <p style="font-size: 1.3em; margin: 20px 0;">微信号：<strong>zhuo-yya</strong></p>
+            <a href="weixin://" class="wechat">打开微信添加</a>
+        </div>
+
+        <div class="section">
+            <h2>学生评价</h2>
+            <p style="font-style: italic; color: #666; padding: 15px; background: #f8f9fa; border-radius: 8px;">
+                "郭老师很耐心，HSK 4级一次就通过了！" —— 安娜，莫斯科
+            </p>
+            <p style="font-style: italic; color: #666; padding: 15px; background: #f8f9fa; border-radius: 8px; margin-top: 15px;">
+                "小班课氛围很好，和同学们一起进步很快。" —— 伊万，圣彼得堡
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 郭老师汉语课堂 | 专注对俄汉语教学</p>
+        <p style="margin-top: 10px;">微信：zhuo-yya</p>
+    </footer>
+</body>
+</html>
